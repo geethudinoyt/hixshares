@@ -1,0 +1,15 @@
+{
+  "input_file": "demo.txt",
+  "output_video": "demo_video.mp4",
+  "file_hash": "59a182ba93dbc7bbe73725d9f51c248b",
+  "encoded_size": 618,
+  "frames": 1,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "block_size": 4,
+  "ecc_ratio": 0.2,
+  "encoding_date": "2026-02-08T21:30:29.185878"
+}

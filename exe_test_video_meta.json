@@ -1,0 +1,13 @@
+{
+  "input_file": "test_exe.txt",
+  "output_video": "exe_test_video.mp4",
+  "file_hash": "e0ef61ff948de25568b8f214bc262211",
+  "data_size": 80,
+  "encoded_size": 167,
+  "frames": 1,
+  "resolution": [
+    1280,
+    720
+  ],
+  "block_size": 4
+}

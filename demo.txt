@@ -1,0 +1,12 @@
+Hello HixShares!
+    
+This is a demonstration of the YouTube storage system.
+You can encode any file into a video and decode it back.
+
+Features:
+- Reed-Solomon error correction
+- Configurable block sizes
+- Metadata preservation
+- Integrity verification
+
+Pretty cool, right?

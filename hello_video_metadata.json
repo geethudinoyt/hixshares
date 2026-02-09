@@ -1,0 +1,15 @@
+{
+  "input_file": "hello.txt",
+  "output_video": "hello_video.mp4",
+  "file_hash": "decfefe32be5e21fee89bd5a8a7034e1",
+  "encoded_size": 282,
+  "frames": 1,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "block_size": 8,
+  "ecc_ratio": 0.1,
+  "encoding_date": "2026-02-08T21:31:01.408848"
+}

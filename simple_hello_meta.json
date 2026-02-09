@@ -1,0 +1,13 @@
+{
+  "input_file": "hello.txt",
+  "output_video": "simple_hello.mp4",
+  "file_hash": "decfefe32be5e21fee89bd5a8a7034e1",
+  "data_size": 134,
+  "encoded_size": 219,
+  "frames": 1,
+  "resolution": [
+    1280,
+    720
+  ],
+  "block_size": 4
+}

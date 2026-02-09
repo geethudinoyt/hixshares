@@ -1,0 +1,15 @@
+{
+  "input_file": "test_data.txt",
+  "output_video": "test_encoded_2.mp4",
+  "file_hash": "c35cc7d8d91728a0cb052831bc4ef372",
+  "encoded_size": 1065402,
+  "frames": 148,
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "block_size": 4,
+  "ecc_ratio": 0.2,
+  "encoding_date": "2026-02-08T21:27:28.164022"
+}
